@@ -1,6 +1,0 @@
-# Introduction
-
-# Goals
-
-# Document Standards
-
